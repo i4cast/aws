@@ -597,7 +597,7 @@ class dAeDFM(builtins.object)
  |
  |  num_ts_dict : dict, keys (dae_layer_list)
  |          obj[key] : int
- |      Number of (observed or letant) time-seres
+ |      Number of (observed or latent) time-series
  |          at specified layers in deep autoencoder
  |      Notes: num_ts_input = num_ts_dict[0]
  |          > num_ts_dict[1] > num_ts_dict[2] > ...
